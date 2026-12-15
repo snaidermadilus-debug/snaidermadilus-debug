@@ -65,7 +65,8 @@ Projetos envolvendo **WebSockets**, servidores web locais/embarcados, bots em **
 <div align="center">
 
 ### 🖥️ Ambiente no Termux & Código
-<img src="https://via.placeholder.com/700x320/0f172a/38bdf8?text=Coloque+aqui+um+print+do+seu+Termux+ou+projeto+Python" alt="Print Termux e Python" width="85%" />
+<img src="https://raw.githubusercontent.com/snaidermadilus-debug/snaidermadilus-debug/main/assets/tuxassist-termux.png" alt="TuxAssist v2.8.0 rodando no Termux" width="85%" />
+
 
 ### 🔌 Bancada ESP32 & Protótipos
 <img src="https://via.placeholder.com/700x320/111827/22c55e?text=Coloque+aqui+foto+do+seu+ESP32+ou+interface+web" alt="Foto ESP32 ou Interface Web" width="85%" />
