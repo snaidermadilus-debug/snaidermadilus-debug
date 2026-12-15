@@ -23,19 +23,7 @@ Eu construo ferramentas, assistentes de terminal, bots e projetos embarcados **d
 * 🐍 **Foco forte em Python:** automação de tarefas, assistentes inteligentes no terminal (CLI/TUI), integração com APIs de IA, servidor MCP e bancos de dados locais.
 * 📱 **Fluxo mobile-first:** desenvolvimento e testes direto no **Termux** (`python`, `node`, `git`, `proot-distro` e utilitários de rede).
 * ⚡ **Hardware & Embarcados:** prototipagem com **ESP32-S3** e **ESP32-C3**, áudio I2S, displays OLED/TFT, sensores e servidores web embarcados.
-* 🌐 **Web, Bots & Segurança:** interfaces web escuras e responsivas, bots para **Telegram** e **Minecraft Bedrock**, além de ferramentas de reconhecimento e auditoria de rede.
-  
----
-
-## 🛠️ Stack & Ferramentas que Uso no Dia a Dia
-
-| Categoria | Tecnologias & Ambiente |
-| :--- | :--- |
-| **Linguagens** | **Python**, **JavaScript / Node.js**, **C++**, **Bash**, **HTML5 / CSS3** |
-| **Ambiente & SO** | **Android (Termux)**, **Linux (`proot-distro` / Debian / Ubuntu)**, **Git / GitHub** |
-| **IA & Automação** | **GROQ API**, **Gemini API**, **MCP (Model Context Protocol)**, **Bots (Telegram / Bedrock)** |
-| **Hardware & IoT** | **ESP32-S3**, **ESP32-C3**, displays **OLED / TFT**, áudio **I2S**, módulos de bateria e sensores |
-| **Rede & Dados** | **Nmap**, **SQLite**, **HTTP / WebSockets** |
+* 🌐 **Web, Bots & Segurança:** interfaces web escuras e responsivas, bots para **Telegram** e **Minecraft Bedrock**, além de ferramentas de reconhecimento e auditoria de rede
 
 ---
 
