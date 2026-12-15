@@ -4,7 +4,6 @@
 
 **Desenvolvedor autodidata • Python & Automação Mobile (Termux) • Sistemas Embarcados (ESP32) • Web & Bots**
 
-<!-- DICA DE IMAGEM: Substitua a URL abaixo por um banner seu ou por uma captura de tela hospedada no seu repo/imgbb/catbox -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=160&section=header&text=SNAIDER_GG&fontSize=42&fontColor=ffffff&animation=twinkling" alt="Banner SNAIDER_GG" />
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
@@ -19,31 +18,43 @@
 
 ## 🧠 Sobre Mim
 
-Eu construo ferramentas, scripts, bots e projetos embarcados **diretamente no Android via Termux**, provando que dá para prototipar, automatizar, testar rede e programar hardware de verdade sem depender de um PC tradicional.
+Eu construo ferramentas, assistentes de terminal, bots e projetos embarcados **diretamente no Android via Termux**, provando que dá para prototipar, automatizar, auditar redes e programar hardware de verdade direto do celular.
 
-* 🐍 **Foco forte em Python:** automação de tarefas, scripts de linha de comando (CLI), painéis no terminal, bots e integração com APIs.
-* 📱 **Fluxo mobile-first:** desenvolvimento no **Termux** (com Linux via `proot-distro`, `git`, `node`, `python` e ferramentas de rede), testando tudo na prática.
-* ⚡ **Hardware & Embarcados:** prototipagem com **ESP32-S3** e **ESP32-C3**, sensores, áudio I2S, displays, servidores web embarcados e testes de integração.
-* 🌐 **Web, Bots & Ferramentas:** interfaces web escuras e responsivas, bots (como integrações com **Telegram** e **Minecraft Bedrock**) e utilitários de auditoria de rede.
+* 🐍 **Foco forte em Python:** automação de tarefas, assistentes inteligentes no terminal (CLI/TUI), integração com APIs de IA, servidor MCP e bancos de dados locais.
+* 📱 **Fluxo mobile-first:** desenvolvimento e testes direto no **Termux** (`python`, `node`, `git`, `proot-distro` e utilitários de rede).
+* ⚡ **Hardware & Embarcados:** prototipagem com **ESP32-S3** e **ESP32-C3**, áudio I2S, displays OLED/TFT, sensores e servidores web embarcados.
+* 🌐 **Web, Bots & Segurança:** interfaces web escuras e responsivas, bots para **Telegram** e **Minecraft Bedrock**, além de ferramentas de reconhecimento e auditoria de rede.
 
 ---
 
 ## 🚀 Projetos & Frentes em Destaque
 
-### 1. **TUXASSIST (ESP32 + IA + Automação)**
-Projeto integrando firmware embarcado (**ESP32-S3 / ESP32-C3**) com comandos por texto e voz via **Telegram**, consultas e automações, telemetria e recursos de hardware.
-* **Destaques:** integração com APIs de IA, comandos remotos, acompanhamento de hardware e evolução contínua do firmware.
+### 1. **TuxAssist v2.8.0 (Assistente de Terminal + IA + MCP + ESP32)**
+Assistente inteligente rodando direto no **Termux** (integrado com **GROQ** / `openai/gpt-oss-120b` e **6 ferramentas MCP**), capaz de interpretar linguagem natural, executar comandos no shell com níveis de permissão configuráveis (`TOTAL`, `MÉDIA`, `RESTRITA`), ler arquivos e se conectar ao ecossistema **ESP32**.
+* **Destaques:** execução natural de comandos no terminal, autocomplete com `Tab`, controle de raciocínio (`/esforco auto`) e integração com ferramentas externas via MCP.
 
 ### 2. **UltraNmap-Pro**
-Interface web mobile-first voltada para auditoria e reconhecimento de rede com **Nmap**, organizada com perfis de varredura e fila de execução para facilitar o uso no celular.
+Interface web mobile-first voltada para auditoria e reconhecimento de rede com **Nmap**, organizada com perfis especializados de varredura e fila de execução para facilitar o uso no celular.
 * **Destaques:** foco em usabilidade mobile, organização de perfis e execução estruturada.
 
 ### 3. **Scripts & Ferramentas em Python + Termux**
-Ferramentas práticas em **Python** para automação, monitoramento, manipulação de dados locais (como **SQLite**) e utilitários rápidos no terminal.
-* **Destaques:** código direto ao ponto, leve para rodar em ARM64/Termux e fácil de adaptar.
+Utilitários práticos em **Python** para automação, monitoramento, coleta de dados com **SQLite** e painéis interativos no terminal.
+* **Destaques:** código leve, otimizado para rodar em ARM64/Termux e fácil de expandir.
 
 ### 4. **Bots, WebSockets & Emulação Web**
-Projetos envolvendo **WebSockets**, servidores web locais/embarcados, bots em **Node.js / Python** e interfaces interativas com controles personalizáveis.
+Projetos envolvendo **WebSockets** de baixa latência, servidores web embarcados no **ESP32-S3**, bots em **Node.js / Python** e interfaces interativas com controles personalizáveis.
+
+---
+
+## 📸 TuxAssist v2.8.0 Rodando na Prática (Termux)
+
+<div align="center">
+
+| Inicialização & Conexão MCP | Execução & Resposta em Linguagem Natural |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/snaidermadilus-debug/snaidermadilus-debug/main/assets/tuxassist-boot.png" alt="TuxAssist v2.8.0 inicializando no Termux" width="280" /> | <img src="https://raw.githubusercontent.com/snaidermadilus-debug/snaidermadilus-debug/main/assets/tuxassist-chat.png" alt="TuxAssist v2.8.0 respondendo no Termux" width="280" /> |
+
+</div>
 
 ---
 
@@ -53,25 +64,9 @@ Projetos envolvendo **WebSockets**, servidores web locais/embarcados, bots em **
 | :--- | :--- |
 | **Linguagens** | **Python**, **JavaScript / Node.js**, **C++**, **Bash**, **HTML5 / CSS3** |
 | **Ambiente & SO** | **Android (Termux)**, **Linux (`proot-distro` / Debian / Ubuntu)**, **Git / GitHub** |
-| **Hardware & IoT** | **ESP32-S3**, **ESP32-C3**, displays **OLED / TFT**, microfone/áudio **I2S**, módulos de bateria e sensores |
-| **Rede & Dados** | **Nmap**, **SQLite**, **HTTP / WebSockets**, integração com **APIs** e **Bots** |
-
----
-
-## 📸 Prints & Bastidores dos Projetos
-
-> **Como adicionar suas imagens:** suba suas fotos/prints em uma pasta `assets/` neste repositório (ex.: `assets/termux-setup.png` e `assets/esp32-proto.jpg`) e substitua os links abaixo.
-
-<div align="center">
-
-### 🖥️ Ambiente no Termux & Código
-<img src="https://raw.githubusercontent.com/snaidermadilus-debug/snaidermadilus-debug/main/assets/tuxassist-termux.png" alt="TuxAssist v2.8.0 rodando no Termux" width="85%" />
-
-
-### 🔌 Bancada ESP32 & Protótipos
-<img src="https://via.placeholder.com/700x320/111827/22c55e?text=Coloque+aqui+foto+do+seu+ESP32+ou+interface+web" alt="Foto ESP32 ou Interface Web" width="85%" />
-
-</div>
+| **IA & Automação** | **GROQ API**, **Gemini API**, **MCP (Model Context Protocol)**, **Bots (Telegram / Bedrock)** |
+| **Hardware & IoT** | **ESP32-S3**, **ESP32-C3**, displays **OLED / TFT**, áudio **I2S**, módulos de bateria e sensores |
+| **Rede & Dados** | **Nmap**, **SQLite**, **HTTP / WebSockets** |
 
 ---
 
