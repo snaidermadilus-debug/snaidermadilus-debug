@@ -24,38 +24,7 @@ Eu construo ferramentas, assistentes de terminal, bots e projetos embarcados **d
 * 📱 **Fluxo mobile-first:** desenvolvimento e testes direto no **Termux** (`python`, `node`, `git`, `proot-distro` e utilitários de rede).
 * ⚡ **Hardware & Embarcados:** prototipagem com **ESP32-S3** e **ESP32-C3**, áudio I2S, displays OLED/TFT, sensores e servidores web embarcados.
 * 🌐 **Web, Bots & Segurança:** interfaces web escuras e responsivas, bots para **Telegram** e **Minecraft Bedrock**, além de ferramentas de reconhecimento e auditoria de rede.
-
----
-
-## 🚀 Projetos & Frentes em Destaque
-
-### 1. **TuxAssist v2.8.0 (Assistente de Terminal + IA + MCP + ESP32)**
-Assistente inteligente rodando direto no **Termux** (integrado com **GROQ** / `openai/gpt-oss-120b` e **6 ferramentas MCP**), capaz de interpretar linguagem natural, executar comandos no shell com níveis de permissão configuráveis (`TOTAL`, `MÉDIA`, `RESTRITA`), ler arquivos e se conectar ao ecossistema **ESP32**.
-* **Destaques:** execução natural de comandos no terminal, autocomplete com `Tab`, controle de raciocínio (`/esforco auto`) e integração com ferramentas externas via MCP.
-
-### 2. **UltraNmap-Pro**
-Interface web mobile-first voltada para auditoria e reconhecimento de rede com **Nmap**, organizada com perfis especializados de varredura e fila de execução para facilitar o uso no celular.
-* **Destaques:** foco em usabilidade mobile, organização de perfis e execução estruturada.
-
-### 3. **Scripts & Ferramentas em Python + Termux**
-Utilitários práticos em **Python** para automação, monitoramento, coleta de dados com **SQLite** e painéis interativos no terminal.
-* **Destaques:** código leve, otimizado para rodar em ARM64/Termux e fácil de expandir.
-
-### 4. **Bots, WebSockets & Emulação Web**
-Projetos envolvendo **WebSockets** de baixa latência, servidores web embarcados no **ESP32-S3**, bots em **Node.js / Python** e interfaces interativas com controles personalizáveis.
-
----
-
-## 📸 TuxAssist v2.8.0 Rodando na Prática (Termux)
-
-<div align="center">
-
-| Inicialização & Conexão MCP | Execução & Resposta em Linguagem Natural |
-| :---: | :---: |
-| <img src="https://raw.githubusercontent.com/snaidermadilus-debug/snaidermadilus-debug/main/assets/tuxassist-boot.png" alt="TuxAssist v2.8.0 inicializando no Termux" width="280" /> | <img src="https://raw.githubusercontent.com/snaidermadilus-debug/snaidermadilus-debug/main/assets/tuxassist-chat.png" alt="TuxAssist v2.8.0 respondendo no Termux" width="280" /> |
-
-</div>
-
+  
 ---
 
 ## 🛠️ Stack & Ferramentas que Uso no Dia a Dia
