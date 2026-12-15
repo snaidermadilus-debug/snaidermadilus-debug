@@ -78,7 +78,7 @@ pkg install python nodejs git proot-distro
 
 ## 🚀 Projetos em destaque
 
-> Troque `NOME-DO-REPO` pelo nome real de cada repositório que você quer mostrar (ideal: os mesmos que estão fixados no perfil).
+> Troque `https://github.com/snaidermadilus-debug/MCP-chat.ia.git` pelo nome real de cada repositório que você quer mostrar (ideal: os mesmos que estão fixados no perfil).
 
 <div align="center">
 
