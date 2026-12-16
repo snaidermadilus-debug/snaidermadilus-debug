@@ -72,14 +72,6 @@ Assistente local para **Termux/Android** que inspeciona e opera o ambiente a par
 - 🌐 **Interface web (React + Vite + Express + Gemini):** chat com **modo AUTO**, que escolhe o modelo conforme o esforço do pedido, e ferramentas somente leitura sobre a pasta de trabalho.
 - 🔐 **Segurança:** tudo roda local (a web escuta só em `127.0.0.1`), cofre criptografado para chaves, redação automática de segredos e bloqueio de caminhos sensíveis (`.env`, `.ssh`, tokens).
 
-## 🚀 TuxAssist
-
-<div align="center">
-
-<a href="https://github.com/snaidermadilus-debug/MCP-chat.ia">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=snaidermadilus-debug&repo=MCP-chat.ia&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0&icon_color=0284c7" alt="MCP-chat.ia" />
-</a>
-
 ---
 
 ## 📫 Contato & links
@@ -92,9 +84,6 @@ Assistente local para **Termux/Android** que inspeciona e opera o ambiente a par
 [![GitHub](https://img.shields.io/badge/GitHub-snaidermadilus--debug-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/snaidermadilus-debug)
 
 </div>
-
----
-
 <div align="center">
   <sub>Feito na raça: testando, errando, corrigindo e construindo, direto do terminal para o mundo real. 🔧</sub>
 
