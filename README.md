@@ -28,17 +28,11 @@
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=snaidermadilus-debug&theme=tokyo-night&hide_border=true&bg_color=0f172a&color=38bdf8&line=0284c7&point=ffffff" alt="Gráfico de atividade" />
 
 </div>
-
----
-
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=snaidermadilus-debug&layout=donut&langs_count=8&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0" alt="Linguagens mais usadas" />
 
 </div>
-
----
-
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,express,vite,tailwind,cpp,arduino,html,css&perline=6" alt="Stack" />
