@@ -20,22 +20,19 @@
 
 ---
 
-## 🧠 Sobre mim
+## 📊 Estatísticas no GitHub
 
-Eu construo **assistentes de IA, ferramentas de terminal, painéis web, bots e projetos embarcados diretamente no Android via Termux**. A ideia é provar que dá para prototipar, automatizar, auditar redes e programar hardware de verdade só com o celular na mão.
+<div align="center">
 
-> [!NOTE]
-> 🐍 **Python** é o coração dos meus assistentes e automações (terminal, IA, servidor MCP).
-> 🔷 **TypeScript** é o que uso para interfaces web full-stack.
-> ⚡ **C++/Arduino** entra quando o projeto pede hardware (ESP32).
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=snaidermadilus-debug&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=0284c7&text_color=e2e8f0" alt="GitHub Stats" />
 
-| Área | O que eu faço | Tecnologias |
-|:--|:--|:--|
-| 🤖 **IA & Assistentes** | Assistentes inteligentes no terminal e na web, integração com Gemini, Groq e Codex, servidor MCP | Python, TypeScript |
-| 🐍 **Automação** | Automação de tarefas, CLIs/TUIs e bancos de dados locais | Python |
-| ⚡ **Hardware & Embarcados** | Protótipos com ESP32-S3 e ESP32-C3, áudio I2S, displays OLED/TFT, sensores e servidores web embarcados | C++ / Arduino |
-| 🌐 **Web & Bots** | Interfaces web escuras e responsivas, bots para Telegram e Minecraft Bedrock | HTML, CSS, JavaScript, Node.js |
-| 🛡️ **Redes & Segurança** | Painel de auditoria de rede com Nmap (em redes autorizadas) | TypeScript, Node.js, Nmap |
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=snaidermadilus-debug&hide_border=true&background=0f172a&ring=0284c7&fire=38bdf8&currStreakLabel=e2e8f0&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" alt="Streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=snaidermadilus-debug&theme=tokyo-night&hide_border=true&bg_color=0f172a&color=38bdf8&line=0284c7&point=ffffff" alt="Gráfico de atividade" />
+
+</div>
 
 ---
 
@@ -66,9 +63,23 @@ Eu construo **assistentes de IA, ferramentas de terminal, painéis web, bots e p
 <a href="https://github.com/snaidermadilus-debug/MCP-chat.ia">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=snaidermadilus-debug&repo=MCP-chat.ia&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0&icon_color=0284c7" alt="MCP-chat.ia" />
 </a>
-<a href="https://github.com/snaidermadilus-debug/UltraNmap-_Pro">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=snaidermadilus-debug&repo=UltraNmap-_Pro&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0&icon_color=0284c7" alt="UltraNmap-_Pro" />
-</a>
+
+## 🧠 Sobre mim
+
+Eu construo **assistentes de IA, ferramentas de terminal, painéis web, bots e projetos embarcados diretamente no Android via Termux**. A ideia é provar que dá para prototipar, automatizar, auditar redes e programar hardware de verdade só com o celular na mão.
+
+> [!NOTE]
+> 🐍 **Python** é o coração dos meus assistentes e automações (terminal, IA, servidor MCP).
+> 🔷 **TypeScript** é o que uso para interfaces web full-stack.
+> ⚡ **C++/Arduino** entra quando o projeto pede hardware (ESP32).
+
+| Área | O que eu faço | Tecnologias |
+|:--|:--|:--|
+| 🤖 **IA & Assistentes** | Assistentes inteligentes no terminal e na web, integração com Gemini, Groq e Codex, servidor MCP | Python, TypeScript |
+| 🐍 **Automação** | Automação de tarefas, CLIs/TUIs e bancos de dados locais | Python |
+| ⚡ **Hardware & Embarcados** | Protótipos com ESP32-S3 e ESP32-C3, áudio I2S, displays OLED/TFT, sensores e servidores web embarcados | C++ / Arduino |
+| 🌐 **Web & Bots** | Interfaces web escuras e responsivas, bots para Telegram e Minecraft Bedrock | HTML, CSS, JavaScript, Node.js |
+| 🛡️ **Redes & Segurança** | Painel de auditoria de rede com Nmap (em redes autorizadas) | TypeScript, Node.js, Nmap |
 
 </div>
 
@@ -85,22 +96,6 @@ Assistente local para **Termux/Android** que inspeciona e opera o ambiente a par
 - 🖥️ **Cliente de terminal (Python):** REPL com interface Rich que conversa com **Gemini, Groq ou Codex** e usa um **servidor MCP próprio** para listar, procurar, ler e escrever arquivos, executar comandos e (opcional) mandar comandos TCP para um ESP32. Um nível de permissão controla o que pode ser executado.
 - 🌐 **Interface web (React + Vite + Express + Gemini):** chat com **modo AUTO**, que escolhe o modelo conforme o esforço do pedido, e ferramentas somente leitura sobre a pasta de trabalho.
 - 🔐 **Segurança:** tudo roda local (a web escuta só em `127.0.0.1`), cofre criptografado para chaves, redação automática de segredos e bloqueio de caminhos sensíveis (`.env`, `.ssh`, tokens).
-
----
-
-## 📊 Estatísticas no GitHub
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=snaidermadilus-debug&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=0284c7&text_color=e2e8f0" alt="GitHub Stats" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=snaidermadilus-debug&hide_border=true&background=0f172a&ring=0284c7&fire=38bdf8&currStreakLabel=e2e8f0&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" alt="Streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=snaidermadilus-debug&theme=tokyo-night&hide_border=true&bg_color=0f172a&color=38bdf8&line=0284c7&point=ffffff" alt="Gráfico de atividade" />
-
-</div>
 
 ---
 
