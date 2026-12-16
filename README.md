@@ -47,16 +47,6 @@ Eu construo **assistentes de IA, ferramentas de terminal, painéis web, bots e p
 
 </div>
 
-Nos meus projetos em destaque (`MCP-chat.ia` + `UltraNmap-_Pro`), a divisão do código é esta:
-
-```text
-TypeScript  █████████████░░░░░░░░░░░░  51%
-Python      ████████████░░░░░░░░░░░░░  47%
-CSS / HTML  ░░░░░░░░░░░░░░░░░░░░░░░░░   2%
-```
-
-<sub>Snapshot por tamanho de código em dez/2026. O gráfico acima se atualiza sozinho.</sub>
-
 ---
 
 ## 🛠️ Stack
@@ -65,23 +55,7 @@ CSS / HTML  ░░░░░░░░░░░░░░░░░░░░░░�
 
 <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,express,vite,tailwind,cpp,arduino,html,css&perline=6" alt="Stack" />
 <br/>
-<img src="https://skillicons.dev/icons?i=bash,linux,git,github&perline=4" alt="Ferramentas" />
-
-</div>
-
-### 📱 Meu setup (mobile-first)
-
-Todo o fluxo de desenvolvimento e testes acontece no **Termux**:
-
-```bash
-pkg update && pkg upgrade
-pkg install python nodejs git proot-distro
-```
-
-* 🐍 `python`: scripts, CLIs, assistentes de IA e servidor MCP
-* 🟢 `node`: servidores Express, bots e painéis web
-* 🔀 `git`: versionamento direto do celular
-* 🐧 `proot-distro`: distros Linux completas dentro do Android
+<img src="https://skillicons.dev/icons?i=bash,linux,git,github&perline=4" alt="Ferramentas" 
 
 ---
 
