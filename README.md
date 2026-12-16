@@ -20,8 +20,6 @@
 
 ---
 
-## 📊 Estatísticas no GitHub
-
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=snaidermadilus-debug&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=0284c7&text_color=e2e8f0" alt="GitHub Stats" />
@@ -36,8 +34,6 @@
 
 ---
 
-## 📈 Linguagens que mais uso
-
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=snaidermadilus-debug&layout=donut&langs_count=8&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0" alt="Linguagens mais usadas" />
@@ -45,8 +41,6 @@
 </div>
 
 ---
-
-## 🛠️ Stack
 
 <div align="center">
 
