@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=180&section=header&text=SNAIDER😁&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="Banner SNAIDER" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=180&section=header&text=SNAIDER_gG&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="Banner SNAIDER" />
 
 <a href="https://github.com/snaidermadilus-debug">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Salve%2C+eu+sou+o+Snaider+%F0%9F%91%8B;Desenvolvedor+autodidata;Python+%7C+TypeScript+%7C+ESP32;Assistentes+de+IA+%26+automa%C3%A7%C3%A3o;Constru%C3%ADdo+direto+do+celular+%F0%9F%93%B1" alt="Typing SVG" />
