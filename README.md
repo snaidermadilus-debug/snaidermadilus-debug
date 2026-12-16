@@ -25,8 +25,6 @@
 
 <img src="https://streak-stats.demolab.com?user=snaidermadilus-debug&hide_border=true&background=0f172a&ring=0284c7&fire=38bdf8&currStreakLabel=e2e8f0&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" alt="Streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=snaidermadilus-debug&theme=tokyo-night&hide_border=true&bg_color=0f172a&color=38bdf8&line=0284c7&point=ffffff" alt="Gráfico de atividade" />
-
 </div>
 <div align="center">
 
