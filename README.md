@@ -88,27 +88,6 @@ Assistente local para **Termux/Android** que inspeciona e opera o ambiente a par
 
 ---
 
-### 📡 Ultra Nmap Pro · [`UltraNmap-_Pro`](https://github.com/snaidermadilus-debug/UltraNmap-_Pro)
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)
-
-Painel web **mobile-first** para executar, acompanhar e analisar auditorias **Nmap** no Android (Termux), no Linux ou em servidores.
-
-- 📋 **52 perfis de scan** prontos, com fallback automático para varredura sem root quando possível.
-- 📡 **Radar animado e cronômetro** para acompanhar cada job em tempo real, com fila de até 2 scans simultâneos e cancelamento limpo de processos.
-- 🔎 **Descoberta de rede** automática (cálculo de CIDR) e **probe web** que coleta título, cabeçalhos e status TLS dos servidores encontrados.
-- 🗂️ **Histórico persistente** e diagnósticos para leitura humana e técnica.
-- 🔐 **Segurança:** bind em `127.0.0.1` por padrão, token opcional, sanitização de alvos e portas e proteção contra path traversal.
-
-> [!WARNING]
-> Use o Ultra Nmap Pro **somente em redes e dispositivos que você tem autorização explícita para testar.**
-
----
-
 ## 📊 Estatísticas no GitHub
 
 <div align="center">
