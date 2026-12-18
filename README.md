@@ -53,7 +53,7 @@ Eu construo **assistentes de IA, ferramentas de terminal, painéis web, bots e p
 | 🤖 **IA & Assistentes** | Assistentes inteligentes no terminal e na web, integração com Gemini, Groq e Codex, servidor MCP | Python, TypeScript |
 | 🐍 **Automação** | Automação de tarefas, CLIs/TUIs e bancos de dados locais | Python |
 | ⚡ **Hardware & Embarcados** | Protótipos com ESP32-S3 e ESP32-C3, áudio I2S, displays OLED/TFT, sensores e servidores web embarcados | C++ / Arduino |
-| 🌐 **Web & Bots** | Interfaces web escuras e responsivas, bots para Telegram e Minecraft Bedrock | HTML, CSS, JavaScript, Node.js |
+| 🌐 **Web & Bots** | Interfaces web escuras e responsivas, bots para Telegram e  | HTML, CSS, JavaScript, Node.js |
 | 🛡️ **Redes & Segurança** | Painel de auditoria de rede com Nmap (em redes autorizadas) | TypeScript, Node.js, Nmap |
 
 </div>
